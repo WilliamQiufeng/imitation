@@ -13,9 +13,10 @@ if TYPE_CHECKING:
 
 IS_NOT_WINDOWS = os.name != "nt"
 
-PARALLEL_REQUIRE = ["ray[debug,tune]~=2.0.0"]
+PARALLEL_REQUIRE = ["ray[debug,tune]>=2.0.0"]
 ATARI_REQUIRE = [
-    "seals[atari]~=0.2.1",
+    "seals[atari]>=0.2.1",
+    "ale-py>=0.8.1"
 ]
 PYTYPE = ["pytype==2023.9.27"] if IS_NOT_WINDOWS else []
 
@@ -45,14 +46,14 @@ TESTS_REQUIRE = (
         "jupyter-client~=6.1.12",
         "moviepy~=1.0.3",
         "mypy~=0.990",
-        "pandas~=1.4.3",
+        "pandas~=3.0.2",
         "pytest~=7.1.2",
         "pytest-cov~=3.0.0",
         "pytest-notebook==0.8.0",
         "pytest-timeout~=2.1.0",
         "pytest-xdist~=2.5.0",
-        "scipy~=1.9.0",
-        "wandb==0.12.21",
+        "scipy>=1.9.0",
+        "wandb>=0.12.21",
         "setuptools_scm~=7.0.5",
         "pre-commit>=2.20.0",
     ]
@@ -195,17 +196,17 @@ setup(
     #   encode only known incompatibilities here. This prevents nasty dependency issues
     #   for our users.
     install_requires=[
-        "gymnasium[classic-control]~=0.29",
+        "gymnasium[classic-control]~=1.2.3",
         "matplotlib",
-        "numpy>=1.15",
-        "torch>=1.4.0",
+        "numpy>=2.3.4",
+        "torch>=2.11.0",
         "tqdm",
         "rich",
         "scikit-learn>=0.21.2",
         "seals~=0.2.1",
-        "stable-baselines3~=2.2.1",
+        "stable-baselines3~=2.8.0",
         "sacred>=0.8.4",
-        "tensorboard>=1.14",
+        "tensorboard>=2.20.0",
         "huggingface_sb3~=3.0",
         "optuna>=3.0.1",
         "datasets>=2.8.0",
