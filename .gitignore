@@ -160,3 +160,6 @@ dmypy.json
 /quickstart/
 
 .vscode/
+
+# Nix
+.direnv/
